@@ -42,6 +42,7 @@ dependencies:
   geolocator: ^14.1.2
   http: ^1.6.0
   intl: ^0.20.3
+  transparent_image: ^2.0.1
 
 dev_dependencies:
   flutter_test:
@@ -67,6 +68,8 @@ flutter:
 
   assets:
     - assets/images/
+    - lib/homeworks/10_meals_app/assets/fonts/
+    - lib/homeworks/10_meals_app/assets/images/
 
   # To add assets to your application, add an assets section, like this:
   # assets:
